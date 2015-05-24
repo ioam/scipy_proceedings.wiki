@@ -1,7 +1,7 @@
 
 * The importance of coupling your representation with data.
 
-* Some of [my thoughts on this](https://github.com/ioam/ioam.github.com/wiki/HoloViews:-Philosophy)
+* Some of [my earlier thoughts on this](https://github.com/ioam/ioam.github.com/wiki/HoloViews:-Philosophy)
 
 * You are (almost) always looking at an impoverished (lossy) representation, even for something as simple as floats.
 
