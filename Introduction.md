@@ -3,7 +3,7 @@ Suggested title: **Effective and reproducible research with HoloViews**
 Key Points
 ==========
 
-* Ever since the first LISP REPL (read-eval-print-loop) in the 1960s the value of immediate, interactive feedback has been understood. In the decades since, there has been a general tendency for programming languages to support *more* dynamic (i.e runtime) features.
+* Ever since the first LISP REPL (read-eval-print-loop) in the 1960s the value of immediate, interactive feedback has been understood. In the decades since, there has been a general tendency for programming languages to support *more* dynamic (i.e runtime) features. Python is one such example of a dynamic, modern language that is very readable and is growing in popularity among researchers.
 
 * Researchers in particular enjoy interactivity in favor of a edit-compile-run cycle. By nature, research involves exploring hypotheses and ideas not all of which will be fruitful or worth keeping. Rapid interactivity and feedback allows researchers to quickly explore ideas.
 
