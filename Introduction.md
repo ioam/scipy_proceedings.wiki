@@ -1,0 +1,14 @@
+Suggested title: **Effective and reproducible research with HoloViews**
+
+Key Points
+==========
+
+* Ever since the first LISP REPL (read-eval-print-loop) in the 1960s the value of immediate, interactive feedback has been understood. In the decades since, there has been a general tendency for programming languages to support *more* dynamic (i.e runtime) features.
+
+* Researchers in particular enjoy interactivity in favor of a edit-compile-run cycle. By nature, research involves exploring hypotheses and ideas not all of which will be fruitful or worth keeping. Rapid interactivity and feedback allows researchers to quickly explore ideas.
+
+* REPLs have downside too: capturing a history of interactive commands has typically been very fragile and error-prone and often needs lots of post-editing. In addition, REPLs have typically been text-based making them easy to work with simple literals (short strings, integers, floats) but nothing more complicated.
+
+* Together with IPython Notebook, HoloViews extends the idea of interactive exploration in a REPL to the common data-structures used to do research and publish papers. The notebook format improves the idea of a REPL by making it easy to build a sequence of commands while also supporting rich-display not traditionally supported by REPLs. 
+
+* In addition to making regular research work more productive and more succinct, HoloViews adopts a declarative style whenever possible and separates concerns: data and semantic information is never mixed with options relating to the display of data. By being far more expressive and concise than traditional approaches, HoloViews makes it far easier to build truly reproducible scientific documents in IPython Notebook.
