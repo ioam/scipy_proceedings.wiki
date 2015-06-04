@@ -16,7 +16,7 @@ Introduction
 Design
 ======
 
-Principles: Declarative (user API, param for developers), separating visualization/elements, composable semantics. Associating sufficient semantic metadata to the element that sensible, immediate plotting is possible by default. Declare semantic relationships between elements, e.g shared dimensions across different element.
+Principles: Declarative (user API, param for developers), separating visualization/elements, composable semantics (as a DB or as visualization). Associating sufficient semantic metadata to the element that sensible, immediate plotting is possible by default. Declare semantic relationships between elements, e.g shared dimensions across different element.
 
 Elements
 --------
