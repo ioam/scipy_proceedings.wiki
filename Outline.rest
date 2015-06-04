@@ -55,6 +55,12 @@ Spaces (Architecture)
 
 * Data structures that allow you to embed these representations in a higher-dimensional space can circumvent this limitation.
 
+Figure: Layout of NdOverlay next to HoloMap indexing curve out of NdOverlay.
+
+Separate Figure?: Grid
+
+* Figure: The nested figure?
+
 Backend
 =======
 
