@@ -1,0 +1,61 @@
+Introduction
+============
+
+* Physical notebooks have been used throughout science to hold intermediate results that may or may not become important/published later on. The process of research generates a lot more data than ends up in the final deliverable.
+
+* To work with any data structure a representation must be chosen (even for simple data such as a  single float).
+
+* For small amounts of data the representation is standard and not controversial. This kind of data is easy to work with interactively even in a simple text-only interpreter.
+
+* For large amounts of data there is a barrier between the data structure and the useful, interpretable representation of it, due to the need for a plotting library. A plotting library is necessary because there is huge number of valid representations for the same dataset. Secondly a text-only interpreter cannot display the output inline anyway, forcing you to view your data with external tools. 
+
+* Due to standardization and worldwide use the web browser has become the universal way to render documents containing rich media. Research tools such as the Jupyter notebook based in the browser overcomes the limitations of text-only interaction.
+
+* HoloViews is the first library explicitly designed to leverage the rich-media formats, enabled by the notebook, bringing the same immediate interaction that is familiar when working in a standard interpreter to larger datasets without immediately needing to address plotting concerns.
+
+Design
+======
+
+Elements
+--------
+
+* Elements are minimal wrappers with semantic information that is general and not specific to plotting.
+* Elements faithfully hold raw data and input numpy arrays are never mutated by HoloViews (except NdElement types).
+* The entire API of all Elements is usable in a standard interpreter.
+
+* As raw data has no well-defined visualization, the Element class provides a hint about the user's conceptualization of the data, which is almost always in a visual form. In order to work with any data the user needs to know what it represents in terms of its dimensionality. Even for very high-dimensional spaces there is a corresponding conceptual representation, e.g. a tabular format.
+
+* Examples: Image and Curve?
+
+* At the same time Elements do not commit the user to using a specific visual representation, because so long as the data has the right shape it is trivial to change the wrapping class to switch between equivalent representations.
+
+* In the notebook environment the transparent rendering of Elements as their corresponding visualization allows the user to conceptualize their data in its visual (and more useful) form.
+
+Heterogeneous Collection
+-----------------------
+
+* In anything but the simplest cases working with Elements individually is insufficient. Typically there can be multiple representations of the same data, multiple simultaneous representations of related data (could be a representation of a dataset coupled with analyses or distinct datasets that are coupled in some other way). These groupings are often semantically meaningful independently from their rendering, though when presented they would typically correspond to complex figures (e.g. including subfigures).
+
+* Collections give you an addressable handle on multiple Elements at once, no matter their type. 
+
+* Joining: ``__add__`` [Example]
+  + It is always possible to display multiple Elements together with a spatial separation between them.
+
+* Overlaying: ``__mul__`` [Example]
+  + If multiple elements are defined within the same spatial extents, it is often useful to render them on top of each other.
+
+* Both of these operators create flexible tree-structures of any depth and breadth. Both subtrees and individual Elements may be selected via attribute-access.
+
+Homogeneous/Dimensioned Spaces
+------------------------------
+
+* Plotting on a computer is usually limited to 2D or 3D projections, limiting the dimensionality of data that can be represented in a single plot. The standard way to explore these higher-dimensional spaces is to spread the plots out over time or space.
+
+* Data structures that allow you to embed these representations in a higher-dimensional space can circumvent this limitation.
+
+Miscellaneous
+-------------
+
+* Separation between Elements and plotting code, minimizes API exposure of your important data, e.g. for pickling. Elements are minimal wrappers.
+
+* HoloViews is enabled by IPython display hooks automatically linking the displayed object type to the code that generates its visual representation.
