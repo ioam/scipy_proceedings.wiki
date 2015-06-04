@@ -16,6 +16,8 @@ Introduction
 Design
 ======
 
+Principles: Declarative, separating plotting/elements.
+
 Elements
 --------
 
@@ -53,10 +55,12 @@ Homogeneous/Dimensioned Spaces
 
 * Data structures that allow you to embed these representations in a higher-dimensional space can circumvent this limitation.
 
-Architecture
-============
+Implementation
+==============
 
 * Options, display hooks, id, plot classes.
+
+
 
 Miscellaneous
 =============
