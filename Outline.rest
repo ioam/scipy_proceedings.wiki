@@ -13,12 +13,12 @@ Introduction
 
 * HoloViews is the first library explicitly designed to leverage the rich-media formats, enabled by the notebook, bringing the same immediate interaction that is familiar when working in a standard interpreter to larger datasets without immediately needing to address plotting concerns.
 
-Design
-======
+Design Principles
+=================
 
 Principles: Declarative (user API, param for developers), separating visualization/elements, composable semantics (as a DB or as visualization). Associating sufficient semantic metadata to the element that sensible, immediate plotting is possible by default. Declare semantic relationships between elements, e.g shared dimensions across different element. Work in the natural dimensions of your data i.e the real-world continuous space instead of directly worrying about samples. Raw data must always be accessible no matter how nested the data is.
 
-Elements
+Elements (Architecture)
 --------
 
 * Elements are minimal wrappers with semantic information that is general and not specific to plotting.
@@ -33,7 +33,7 @@ Elements
 
 * In the notebook environment the transparent rendering of Elements as their corresponding visualization allows the user to conceptualize their data in its visual (and more useful) form.
 
-Heterogeneous Collection
+Heterogeneous Collection (Architecture)
 -----------------------
 
 * In anything but the simplest cases working with Elements individually is insufficient. Typically there can be multiple representations of the same data, multiple simultaneous representations of related data (could be a representation of a dataset coupled with analyses or distinct datasets that are coupled in some other way). These groupings are often semantically meaningful independently from their rendering, though when presented they would typically correspond to complex figures (e.g. including subfigures).
@@ -48,15 +48,15 @@ Heterogeneous Collection
 
 * Both of these operators create flexible tree-structures of any depth and breadth. Both subtrees and individual Elements may be selected via attribute-access.
 
-Homogeneous/Dimensioned Spaces
-------------------------------
+Spaces (Architecture)
+---------------------
 
 * Plotting on a computer is usually limited to 2D or 3D projections, limiting the dimensionality of data that can be represented in a single plot. The standard way to explore these higher-dimensional spaces is to spread the plots out over time or space.
 
 * Data structures that allow you to embed these representations in a higher-dimensional space can circumvent this limitation.
 
-Implementation
-==============
+Backend
+=======
 
 * Options, display hooks, id, plot classes.
 
