@@ -46,7 +46,7 @@ Heterogeneous Collection (Architecture)
 * Overlaying: ``__mul__`` [Figure Example]
   + If multiple elements are defined within the same spatial extents, it is often useful to render them on top of each other.
 
-* Both of these operators create flexible tree-structures of any depth and breadth. Both subtrees and individual Elements may be selected via attribute-access.
+* Both of these operators create flexible tree-structures of any depth and breadth. Both subtrees and individual Elements may be selected via attribute-access. Figure: Repr example of the tree structure.
 
 Spaces (Architecture)
 ---------------------
