@@ -61,6 +61,18 @@ Backend
 * Options, display hooks, id, plot classes.
 
 
+Discussion
+==========
+
+Reproducibility
+---------------
+
+* Makes notebook format works by capturing all the steps by being compact succinct and holding onto data is always available. Declarative is related to succinct. 
+
+* Best practice, random numbers, version control, restart and re-run.
+
+
+
 
 Miscellaneous
 =============
