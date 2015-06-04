@@ -53,8 +53,13 @@ Homogeneous/Dimensioned Spaces
 
 * Data structures that allow you to embed these representations in a higher-dimensional space can circumvent this limitation.
 
+Architecture
+============
+
+* Options, display hooks, id, plot classes.
+
 Miscellaneous
--------------
+=============
 
 * Separation between Elements and plotting code, minimizes API exposure of your important data, e.g. for pickling. Elements are minimal wrappers.
 
