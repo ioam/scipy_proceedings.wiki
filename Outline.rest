@@ -27,7 +27,7 @@ Elements (Architecture)
 
 * As raw data has no well-defined visualization, the Element class provides a hint about the user's conceptualization of the data, which is almost always in a visual form. In order to work with any data the user needs to know what it represents in terms of its dimensionality. Even for very high-dimensional spaces there is a corresponding conceptual representation, e.g. a tabular format.
 
-* Examples: Image and Curve?
+* Figure Example: Image and Curve?
 
 * At the same time Elements do not commit the user to using a specific visual representation, because so long as the data has the right shape it is trivial to change the wrapping class to switch between equivalent representations.
 
