@@ -16,7 +16,7 @@ Introduction
 Design
 ======
 
-Principles: Declarative, separating plotting/elements.
+Principles: Declarative (user API, param for developers), separating visualization/elements, composable semantics. Associating sufficient semantic metadata to the element that sensible, immediate plotting is possible by default.
 
 Elements
 --------
