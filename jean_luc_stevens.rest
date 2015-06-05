@@ -70,23 +70,26 @@ Introduction
 Design Principles
 -----------------
 
+.. include:: ./papers/jean-luc_stevens/Design_Principles.rst
+
+
 Elements
 ~~~~~~~~
 
- ..
-    (Architecture)
+.. include:: ./papers/jean-luc_stevens/Elements.rst
+
 
 Collections
 ~~~~~~~~~~~
 
- ..
-    (Architecture)
+.. include:: ./papers/jean-luc_stevens/Collections.rst
+
 
 Spaces
 ~~~~~~
 
- ..
-    (Architecture)
+.. include:: ./papers/jean-luc_stevens/Spaces.rst
+
 
 Backend
 ~~~~~~~
