@@ -11,10 +11,12 @@ useful e.g to check the number of pages):
   git clone https://github.com/ioam/scipy_proceedings.wiki.git
   ``
 
-3. Make a symbolic link ``jean_luc_stevens.rst`` from the
-scipy_proceedings.wiki in ``papers/jean-luc_stevens``.
+3. Make a symbolic link ``jean_luc_stevens.rest`` from the
+scipy_proceedings.wiki to ``papers/jean-luc_stevens/jean_luc_stevens.rst``.
 
-4. Run this at the top-level of the scipy_proceeding repository
+4. Edit the file ``jean_luc_stevens.rest`` in emacs and work as a normal git repository (fetching more often in case someone else working on the wiki!)
+
+5. Run this at the top-level of the scipy_proceeding repository
 (assuming you folllowed the official instructions and satisfied all
 the dependencies):
 
@@ -22,6 +24,6 @@ the dependencies):
   ./make_paper.sh papers/jean-luc_stevens/
   ``
 
-5. View the output in the ``scipy_proceedings/output`` directory.
+6. View the output in the ``scipy_proceedings/output`` directory.
 
 
