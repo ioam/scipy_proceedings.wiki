@@ -9,3 +9,6 @@
 :author: James A. Bednar
 :email: jbednar@inf.ed.ac.uk
 :institution: Institute for Adaptive and Neural Computation, University of Edinburgh
+
+Wiki-based draft of the paper - see the [workflow
+page](https://github.com/ioam/scipy_proceedings/wiki/Workflow).
