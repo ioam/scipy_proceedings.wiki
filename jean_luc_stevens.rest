@@ -10,13 +10,19 @@
 :email: jbednar@inf.ed.ac.uk
 :institution: Institute for Adaptive and Neural Computation, University of Edinburgh
 
-Wiki-based draft of the paper - see the `workflow
-page <https://github.com/ioam/scipy_proceedings/wiki/Workflow>`_.
 
 
 ..
-   NOTES
-   =====
+   Provisional title
+
+
+--------------------------------------------------
+Effective and reproducible research with HoloViews
+--------------------------------------------------
+
+..
+   GENERAL NOTES
+   =============
 
    * The importance of coupling your representation with data.
 
@@ -42,3 +48,54 @@ page <https://github.com/ioam/scipy_proceedings/wiki/Workflow>`_.
 
    * Part of the reason in the traditional disconnect between data/representation is the difference between data that is easily represented as text (ints, floats, short strings) and data that need graphical display (e.g to raster/SVG etc). The IPython Notebook display system removes this restriction.
 
+
+
+.. class:: abstract
+
+   This is a temporary placeholder for the abstract.
+
+   And this is the second paragraph in the abstract.
+
+.. class:: keywords
+
+   reproducible, interactive, visualization, notebook
+
+
+Introduction
+------------
+
+This is a placeholder for the Introduction.
+
+
+Design Principles
+-----------------
+
+Elements
+~~~~~~~~
+
+ ..
+    (Architecture)
+
+Collections
+~~~~~~~~~~~
+
+ ..
+    (Architecture)
+
+Spaces
+~~~~~~
+
+ ..
+    (Architecture)
+
+Backend
+~~~~~~~
+
+
+
+Discussion
+----------
+
+
+Reproducibility
+~~~~~~~~~~~~~~~
