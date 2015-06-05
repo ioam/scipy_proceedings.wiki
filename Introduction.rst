@@ -13,4 +13,39 @@
       * In addition to making regular research work more productive and more succinct, HoloViews adopts a declarative style whenever possible and separates concerns: data and semantic information is never mixed with options relating to the display of data. By being far more expressive and concise than traditional approaches, HoloViews makes it far easier to build truly reproducible scientific documents in IPython Notebook.
 
 
-This is a placeholder for the Introduction.
+..
+
+
+.. class:: abstract
+
+   The process of scientific investigation is both varied and
+   continuously evolving. Regardless of the domain, research involves
+   stretches of uncertain exploration punctuated by the distillation
+   of crucial findings and the dissemination of results. The
+   initial exploration phase is traditionally symbolised by the
+   notebook or research journal whereas the latter is the final
+   deliverable in the form of a peer-reviewed publication.
+
+   Although the principles of research are unchanged, the work of the
+   investigator has been revolutionised by the modern computer. It is
+   now possible to interact with vast data sets, rapidly exploring
+   different visualisations and analyses.
+
+   Although this has increased the speed of exploration, this has come
+   at the cost of reproducibility, a cornerstone of the scientific
+   method. In some fields, the lack of reproducibility is a major
+   problem, making it clear that there is still scope for improving in
+   how we use computers for research.
+
+   In this paper we show how ...
+
+
+.. class:: keywords
+
+   reproducible, interactive, visualization, notebook
+
+
+Introduction
+------------
+
+This is the intro
