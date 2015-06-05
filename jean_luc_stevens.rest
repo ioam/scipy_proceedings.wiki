@@ -50,20 +50,6 @@ Effective and reproducible research with HoloViews
 
 
 
-.. class:: abstract
-
-   This is a temporary placeholder for the abstract.
-
-   And this is the second paragraph in the abstract.
-
-.. class:: keywords
-
-   reproducible, interactive, visualization, notebook
-
-
-Introduction
-------------
-
 .. include:: ./papers/jean-luc_stevens/Introduction.rst
 
 
