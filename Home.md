@@ -29,3 +29,7 @@ the dependencies):
 6. View the output in the ``scipy_proceedings/output`` directory.
 
 
+**NOTE:** This approach should work with other files, not just
+  ``jean_luc_stevens.rest``. We don't want to all making edits at once
+  so I suggest we break it down into the agree sections and point the
+  symbolic link to whatever bit we are working on!
