@@ -9,6 +9,3 @@
 :author: James A. Bednar
 :email: jbednar@inf.ed.ac.uk
 :institution: Institute for Adaptive and Neural Computation, University of Edinburgh
-
-
-This is the draft of the paper based on the wiki. 
