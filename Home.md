@@ -7,9 +7,9 @@ useful e.g to check the number of pages):
 
 2. Clone this wiki in the ``papers/jean-luc_stevens`` folder:
 
-``
-git clone https://github.com/ioam/scipy_proceedings.wiki.git
-``
+  ``
+  git clone https://github.com/ioam/scipy_proceedings.wiki.git
+  ``
 
 3. Make a symbolic link ``jean_luc_stevens.rst`` from the
 scipy_proceedings.wiki in ``papers/jean-luc_stevens``.
@@ -18,9 +18,9 @@ scipy_proceedings.wiki in ``papers/jean-luc_stevens``.
 (assuming you folllowed the official instructions and satisfied all
 the dependencies):
 
-``
-./make_paper.sh papers/jean-luc_stevens/
-``
+  ``
+  ./make_paper.sh papers/jean-luc_stevens/
+  ``
 
 5. View the output in the ``scipy_proceedings/output`` directory.
 
