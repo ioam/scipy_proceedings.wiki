@@ -20,5 +20,18 @@
 Design Principles
 -----------------
 
-Hello
+The core design principles of HoloViews are those underpinning all
+interactive interpreters, generalized to support the exploratory needs
+of the modern researcher:
+
+
+* Without a suitable representation there is no meaningful handle on
+  underlying data.
+* The value of data is bounded by its representations; only its
+  representations are understandable by other researchers.
+* If representation is *transparent* and *automatic*, the
+  representation is the *useful proxy* for the data itself.
+
+
+
 
