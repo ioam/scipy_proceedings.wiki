@@ -125,10 +125,10 @@ as matplotlib [3].
 
 Here we introduce HoloViews, a library of simple classes designed to
 reestablish the link between data with its representation. Although
-HoloViews is not a plotting package, it offers visual representations
-of your data within the IPython Notebook environment. The result is
-research that is more interactive, more concise, more declarative and
-more reproducible.
+HoloViews is not a plotting package, it is designed to offer a useful
+visual representation of your data while working in the IPython
+Notebook environment. The result is research that is more interactive,
+more concise, more declarative and more reproducible.
 
 
 ..
