@@ -52,10 +52,6 @@ Effective and reproducible research with HoloViews
 
 .. include:: ./papers/jean-luc_stevens/Introduction.rst
 
-
-Design Principles
------------------
-
 .. include:: ./papers/jean-luc_stevens/Design_Principles.rst
 
 
