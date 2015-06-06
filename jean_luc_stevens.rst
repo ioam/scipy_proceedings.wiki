@@ -88,3 +88,6 @@ Discussion
 
 Reproducibility
 ~~~~~~~~~~~~~~~
+
+
+.. include:: ./papers/jean-luc_stevens/References.rst
