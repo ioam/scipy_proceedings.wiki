@@ -107,7 +107,7 @@ complex, dynamic documents.
 
 The emergence of the web browser as a platform has been exploited by
 the scientific and Python communities with the development of tools
-such as the IPython Notebook [1] and SAGE MathCloud [2]. These
+such as the IPython Notebook [1]_ and SAGE MathCloud [2]_. These
 projects, offer interactive computation sessions in a notebook format
 instead of a traditional text prompt. Although similar to the
 traditional text-only interpreters, these notebooks allow embedding of
