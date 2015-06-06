@@ -90,8 +90,8 @@ gain traction.
  ..
     NOTE: Don't want to insult IPython Qt people!
 
-The disconnect between data and its representation
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Fixing the disconnect between data and representation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 As text-based interpreters failed to scale to workflows involving data
 that could not be usefully represented as text, the web browser
