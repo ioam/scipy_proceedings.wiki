@@ -70,6 +70,9 @@ Backend
 Discussion
 ==========
 
+* Pandas dataframes have a convenient plot method. This means *if* you always process your data as dataframes and *if* the capabilities of the pandas plotting are sufficient with little/no customization, then this has many of the same benefits of HoloViews. The difference is that typical visualizations are complex and compositional which HoloViews handles but the output of pandas plot will not. You can write custom plotting code for pandas but this defeats the point.
+
+
 Reproducibility
 ---------------
 
