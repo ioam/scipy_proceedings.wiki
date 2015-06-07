@@ -76,10 +76,13 @@ Spaces
 Backend
 ~~~~~~~
 
+.. include:: ./papers/jean-luc_stevens/Backend.rst
 
 
 Discussion
 ----------
+
+.. include:: ./papers/jean-luc_stevens/Discussion.rst
 
 
 Reproducibility
