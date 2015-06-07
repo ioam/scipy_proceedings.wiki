@@ -59,8 +59,20 @@ This goal immediately imposes an initial set of constraints:
   its visual representation. That doesn't mean this information can't
   be usefully used in display, but such information must not be
   inherently *about* display.
+* As the atomic elements must be simple due to the reasons listed
+  above, they need to be *compositional* in order to be able to build
+  complex datastructures with complex representations corresponding to
+  complex figures.
 * As any reasonable visualization has many parameters, there needs to
   be a complete separation between data and plotting concerns.
+
+The result of satisfying these constraints is that you can build
+datastructures that correspond to complex, publication quality figures
+which exist completely independently of plotting concerns. Due to the
+complete separation of plotting concerns from the data itself, these
+data structures do not contain any information about how they are
+displayed.
+
 
 ..
    * if representation is *transparent* and *automatic*, the
