@@ -21,7 +21,11 @@ corresponding semantics. For instance, we can associate richer
 semantic metadata to our input values with the declaration
 ``d=Curve(range(10), kdims=['weight'], vdims=['height'])``.
 
-To be clear, this new object does not keep track of display attributes
+
+..
+   Good place to put a figure here?
+
+to be clear, this new object does not keep track of display attributes
 (such as the color of the line shown) but it does keep track of the
 semantics of the associated dimensionality, namely that the *x*-axis
 spans a dimension called 'weight' while the *y*-axis spans a dimension
