@@ -33,11 +33,19 @@ together is implemented by the ``+`` operator and the act of
 overlaying two elements together is implemented by the ``*``
 operator. There is no limit to how many elements may be related to
 each other with these operators, and no limit to the depth or
-complexity of these relationships.
+complexity of these relationships and these compositions are
+unconstrained by the element type.
 
-
-
-
-
-
-
+The object built by the application of these two operators is a highly
+flexible tree datastructure: intermediate node correspond either to
+the ``+`` or ``*`` relationships and the leaf nodes are the element
+primitives. These trees are fully indexable to allow access any
+particular subtree or any leaf element. As the elements may be of
+heterogeneous types, indexing is achieved by a semantic ``group`` and
+``label`` string defined on all element primitives. Using the default
+``group`` and ``label`` indexing, you always have a means to index
+your data out of the tree using either dictionary-style or
+attribute-style access. This two-level indexing system is
+automatically supported by HoloViews, but the user is free implement
+any indexing scheme they choose. In practice, we find the automatic
+two level indexing system practical for even the most complex figures.
