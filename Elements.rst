@@ -1,4 +1,6 @@
 
+..
+   Call these the Element primitives?
 
 The atomic classes that wrap raw data are the ``Element``
 classes. These classes are named by the representation they associate
@@ -50,8 +52,8 @@ value dimensions.
   Add something about providing an extensible library of Elements as
   primitives to compose complex plots.
 
-To summarise, there are many available element types as there are many
-common visual representations for data. Within the set of all
+To summarise, there are many available element primitives as there are
+many common visual representations for data. Within the set of all
 elements, there are subsets forming equivalence classes according to
 the allowed number of key and value dimensions. Within these groups,
 you can easily cast your data between equivalent representations so
@@ -61,5 +63,6 @@ details of display attributes even though they act as objects whose
 display can be easily customised. We return to this point later.
 
 ..
-   From a Curve object, only conversion to Scatter works!!
-   Should be able to also do Histogram(curve) or Bars(curve) as the number of key/value dimensions match.
+   From a Curve object, only conversion to Scatter works!!  Should be
+   able to also do Histogram(curve) or Bars(curve) as the number of
+   key/value dimensions match.
