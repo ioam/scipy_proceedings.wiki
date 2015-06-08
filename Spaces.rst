@@ -45,7 +45,7 @@ dimensioned spaces include:
   each grid axis maps onto a data dimension.
 
 * NdLayouts/NdOverlays - Dimensioned equivalents to the Layout and
-  Overlay data structures listed above.
+  Overlay data structures introduced in the collections section.
 
 Since these datastructures are all composable even very highly
 dimensioned data can be explored trivially without having to worry
@@ -65,7 +65,13 @@ representation in just a few lines of code.
 
 To get a real sense of how composing data and generating complex
 figures works within this framework we can explore some artificial
-data. Here we will simply vary the phase and frequency of a sine wave:
+data. Here we will simply vary the phase and frequency of a sine wave.
+We therefore declare the dimensions of our data as 'Phase' and
+'Frequency'. This declares the space your data lives in. Once the
+dimensions are declared the HoloMap and the other space datastructures
+work very much like a regular Python dictionary and can be constructed
+in the same way, either by supplying a dictionary directly with a key
+tuple matching the number of dimensions or via ``__setitem__``.
 
 .. code-block:: python
    :linenos:
@@ -80,8 +86,11 @@ data. Here we will simply vary the phase and frequency of a sine wave:
                        for freq in frequencies}
 	curves      = hv.HoloMap(data, kdims=dims)
 
-To view the same data in a different form we can simply assign the
-Frequency dimension to be overlaid:
+
+Now we have declared a dimensioned space for the data, that space can
+be transformed in any number of ways by grouping particular dimensions
+into the different data structures, e.g. we can assign the 'Frequency'
+dimension to be overlaid:
 
 .. code-block:: python
    :linenos:
