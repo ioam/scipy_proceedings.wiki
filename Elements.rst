@@ -46,6 +46,10 @@ independent dimension (*x*-axis) and the value dimension
 general, key dimensions are those you may use to index the data in the
 value dimensions.
 
+..
+  Add something about providing an extensible library of Elements as
+  primitives to compose complex plots.
+
 To summarise, there are many available element types as there are many
 common visual representations for data. Within the set of all
 elements, there are subsets forming equivalence classes according to
