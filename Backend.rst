@@ -68,3 +68,11 @@ documentation. This customizability also extends to the selection of
 the rendering backend allowing the user to quickly switch between png,
 svg, pdf, interactive d3, interactive widgets and various video
 formats.
+
+This design also maps very well on the type of workflows that are
+common in science, constantly switching between phases of exploration
+and periods of writing up. Plots can be created without any effort,
+customized through an interactive and iterative process and the final
+set of plotting options can then be distilled into a small and
+self-contained set of options, which are distinct from the actual data
+that is being displayed.
