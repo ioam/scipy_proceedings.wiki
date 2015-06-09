@@ -1,42 +1,70 @@
-The design principles discussed the user facing HoloViews API in some
-detail, however exploring some of the core principles behind the
-internal design and organization of HoloViews will reveal just how
-powerful and extensible this approach is. In particular it will serve
-to make it clear how HoloViews differs from a normal plotting package.
+In this section we show how HoloViews achieves a total separation of
+concerns, keeping the composable datastructures we have introduced
+completely separate from customization options. Using a single integer
+id attribute, along with optional group and label strings, we can make
+simple wrappers around the raw data appear as rich, stateful and
+customizable objects. In the process we will discover how useful and
+extensible this level of separation is, allowing the user to quickly
+and easily customize almost aspect of their plots, switch out plotting
+backend and render to different formats without changing anything
+about the actual data wrapper.
 
-The previous section listed the complete separation between data and
-plotting as one of the core design principles. However, following the
-Element, Container and Space examples one would be excused in thinking
-that they are in fact intimately linked. This is an important point,
-to the user the distinction between data and representation should be
-immaterial, the separation exists solely as a separation of
-concerns. The data should always be accessible in it's raw form, while
-the precise plotting options are secondary.
+.. figure:: display_system.pdf
+   :scale: 80%
+   :align: center
+   :figclass: w
 
-Figure: Diagram of the link between Element, OptionTree and plotting
-classes.
+As stated above the actual link between the data structure and the
+rendered representation consists of a single integer id and optionally
+the assigned group and label specification. Starting with the simplest
+example of plotting a single Curve Element we will provide a step by
+step breakdown of how the different components of the system interact:
 
-The actual link between the data structure and the rendered
-representation consists of a single integer id and optionally the
-assigned group and label specification. These attributes may then be
-associated with specific plotting, styling and normalization options,
-which are stored on a completely separate data structure. This has
-numerous benefits:
+1. When defining any HoloViews data structure an optional group and
+   label may be assigned, which may be used to apply specific options
+   to any object that shares those attributes. In our example this is
+   a simple **Curve** object with group **X** and label **Y**.
 
-* The data itself is kept separate from backend and version specific
-  display and rendering options.
+2. Options may be defined on the Store.options, a tree like structure
+   allowing customization of options by type, group and label. Each
+   object may also be customized individually by automatically
+   assigning it an integer id.
 
-* Plotting options can be customized entirely separately.
+3. When executing a notebook cell containing a HoloViews object a
+   display hook captures the object, looks up the appropriate plotting
+   class and renderer in the ``Store.registry``.
 
-* Style and plotting templates can be predefined for individual plots.
+4. The registered plot renderer is given the Curve Element that is to
+   be plotted, which will then instantiate the plotting class with the
+   appropriate **plot options**.
 
-In particular the first point is important, while HoloViews uses
-matplotlib as its primary backend, it is technically backend
-agnostic. Due to the separation of concerns a HoloViews datastructure
-may in future be rendered with any plotting backend the community
-decides to implement.
+5. The instantiated plotting class can then execute the appropriate
+   plotting function (in this case simply ``plt.plot``) and supply it
+   with the defined **style options**. Additionally the plotting code
+   may internally look up any other option groups that have been
+   defined, e.g. normalization options.
 
-Additional points to make:
+6. Finally the renderer will render the plotting output, in this case
+   a matplotlib figure object, to the selected figure or animation
+   format, which is then wrapped in HTML and returned to the notebook
+   for inline display.
 
-* Magics, tab-completion, ease of discovery
-* Rendering backends: png, svg, pdf, d3, nbagg, video
+This system has several major benefits over the regular plotting
+workflow. The primary benefit is of course that the user does not have
+to worry about calling any plotting code themselves. Secondly all the
+possible customization options are available in one place and may be
+customized for particular objects. Finally, each of these steps is
+completely extensible, the user may override the mapping between
+HoloViews objects and their plotting and rendering classes, add new
+options or even new option groups.
+
+One major benefit of having all the customization options available in
+one place is the ease of discovery and interactivity this brings with
+it. If the default plotting options are not satisfactory to the user
+they can customize the plots iteratively by exploring the plot and
+style options through a comprehensive help system and tab-completable
+interface with immediate feedback, instead of digging through endless
+documentation. This customizability also extends to the selection of
+the rendering backend allowing the user to quickly switch between png,
+svg, pdf, interactive d3, interactive widgets and various video
+formats.
