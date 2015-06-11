@@ -24,6 +24,8 @@ rendered.
    content, the customization options and the plotting and rendering
    system. :label:`schematic`
 
+.. HoloViews is enabled by IPython display hooks automatically linking the displayed object type to the code that generates its visual representation.
+
 The connection between the data structure and the rendered
 representation is made according to the object type, the
 aforementioned id integer and optionally specified group and label
