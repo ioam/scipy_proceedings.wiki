@@ -17,7 +17,8 @@
 
    Design Principles.
 
-Design Principles
+
+Design principles
 -----------------
 
 The design principles of HoloViews are an extension of the basic

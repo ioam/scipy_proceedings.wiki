@@ -55,6 +55,15 @@ Effective and reproducible research with HoloViews
 .. include:: ./papers/jean-luc_stevens/Design_Principles.rst
 
 
+Data Structures
+---------------
+
+In this section we discuss the data structures that hold the data and
+the essential semantic content of interest. First we introduce the
+Element primitives and then the basic ways they can be combined in
+collection section. Finally we will discuss working with elements
+embedded in high-dimensional spaces.
+
 Elements
 ~~~~~~~~
 
@@ -74,7 +83,7 @@ Spaces
 
 
 Customizing the representation
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------
 
 .. include:: ./papers/jean-luc_stevens/Customization.rst
 
