@@ -53,7 +53,12 @@ workflow where the visualization details of a plot can be easily and
 quickly iteratively refined, until the user has arrived at a succint
 style specification for their polished visualization. It also means
 that options are easily extendable, new options may be added at any
-time and will immediately become available for tab-completion.
+time and will immediately become available for tab-completion. In
+fact, the plotting code for each Element and container type may be
+switched out completely and the options system will automatically
+reflect the changes in the available customization options. This let's
+the user work with a variety of plotting backends at the same time
+without even having to worry about the different plotting APIs.
 
 The diagram and example in Figure :ref:`schematic` provides an overall
 summary of how the different components interact. The user defines the
@@ -75,19 +80,6 @@ the specified options will apply to. Finally, in the output section we
 can see how these options have altered the rendered output of our
 example from Figure :ref:`layout`, which remains almost entirely
 unchanged except for a modified ``id`` value.
-
-The separation between the data and the plotting code, allows the user
-to define precisely **what** they want to plot, without having to
-worry about **how** to do so. In fact, the plotting code for each
-Element and container type may be switched out completely, which let's
-the user work with different plotting backends without even having to
-worry about the different plotting APIs.
-
-The separation between the data and the options system let's the user
-get an initial impression of what their data looks like before
-worrying about customizing it.  All the options are therefore easily discoverable
-without continuously consulting some external
-documentation.
 
 This design also maps very well on the type of workflows that are
 common in science, constantly switching between phases of exploration
