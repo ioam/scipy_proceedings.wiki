@@ -3,6 +3,21 @@ This is the discussion
 .. Points we would like Jim to mention
 
    * Notebook testing: Split between display and data tests. Made possible because data structures are content only.
+   * Some mention that because we have datastructures you can pickle them.
+   * Entire styles can be switched out to rerender the same data (by replacing the OptionsTree)
+   * 
+
+.. Comment from outline
+
+   * Pandas dataframes have a convenient plot method. This means if you always process your data as   
+     dataframes and if the capabilities of the pandas plotting are sufficient with little/no     
+     customization, then this has many of the same benefits of HoloViews. The difference is that typical 
+     visualizations are complex and compositional which HoloViews handles but the output of pandas plot 
+     will not. You can write custom plotting code for pandas but this defeats the point.
+
+   * Reproducibility: Makes notebook format works by capturing all the steps by being compact succinct 
+     and holding onto data is always available. Declarative is related to succinct.
+     Best practice, random numbers, version control, restart and re-run.
 
 .. Originally from spaces
 
