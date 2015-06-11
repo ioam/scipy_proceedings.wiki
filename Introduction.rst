@@ -98,8 +98,8 @@ The process of scientific investigation is both varied and
 continuously evolving. Regardless of the domain, research involves
 stretches of uncertain exploration punctuated by periods where crucial
 findings are distilled and disseminated. On one hand, there is the
-exploratory phase, symbolised by an ongoing research log whereas the
-latter stage is typically signified by the final, peer-reviewed
+exploratory phase, characterized by an ongoing research log whereas
+the latter stage is typically signified by the final, peer-reviewed
 publication.
 
 Although the core principles of the research process are unchanging,
@@ -203,10 +203,10 @@ Despite the greatly improved capabilities of these tools for
 computational interaction, the spirit of the interactive interpreter
 has not been restored: there is an ongoing disconnect between data and
 its representation. This artificial distinction is a lingering
-consequence of a text-only world and has resulted in a stark strict
-split between how we conceptualise 'simple' and 'complex' data. This
-split can be easily identified by the import of an external plotting
-package (such as matplotlib [3]) in order to generate a more useful
+consequence of a text-only world and has resulted in a strict split
+between how we conceptualise 'simple' and 'complex' data. This split
+can be easily identified by the import of an external plotting package
+(such as matplotlib [3]) in order to generate a more useful
 representation of the data.
 
 Here we introduce HoloViews, a library of simple classes designed to
