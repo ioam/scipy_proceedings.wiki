@@ -73,8 +73,8 @@ Spaces
 .. include:: ./papers/jean-luc_stevens/Spaces.rst
 
 
-Backend
-~~~~~~~
+Customizing the representation
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. include:: ./papers/jean-luc_stevens/Backend.rst
 
