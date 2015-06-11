@@ -76,7 +76,7 @@ Spaces
 Customizing the representation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. include:: ./papers/jean-luc_stevens/Backend.rst
+.. include:: ./papers/jean-luc_stevens/Customization.rst
 
 
 Discussion
