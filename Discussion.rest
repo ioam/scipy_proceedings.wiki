@@ -1,6 +1,10 @@
 This is the discussion
 
-.. Originally from spaces?
+.. Points we would like Jim to mention
+
+   * Notebook testing: Split between display and data tests. Made possible because data structures are content only.
+
+.. Originally from spaces
 
    Various solutions exist to bring interactivity to scientific
    visualization including IPython notebook widgets, Bokeh and the R
@@ -9,7 +13,6 @@ This is the discussion
    up always requires additional effort and custom code, placing a
    barrier to their primary use case, the interactive exploration of
    data.
-
 ..
    .. [shiny] RStudio, Inc, *shiny: Easy web applications in R.*,
 			  http://shiny.rstudio.com, 2014.
