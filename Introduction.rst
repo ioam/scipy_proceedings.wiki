@@ -157,6 +157,23 @@ text-only approach but have been constrained by their limited
 interoperability, openness and standardisation.
 
 
+.. figure:: introductory_layout_example.png
+   :scale: 25%
+   :align: center
+   :figclass: w
+
+   Example of a HoloViews datastructure and its display representation
+   taken from an IPython Notebook session. The array ``data`` is a
+   400x400 numpy array corresponding to a rendering of part of the
+   Mandelbrot Set. **A.** The ``Raster`` element display the ``data``
+   overlaid by with a horizontal line corresponding to the ``HLine``
+   element. The histogram shown is a ``Histogram`` element, showing
+   the distribution of values in the array. **B.** A ``Curve`` element
+   showing the values across the middle of the ``Raster`` image as
+   indicated by the blue horizontal line. :label:`layout`
+
+
+
 Fixing the disconnect between data and representation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -198,8 +215,9 @@ HoloViews is not a plotting package, it is designed to offer a useful
 datastructures with rich, customizable visual representations in the
 IPython Notebook environment. The result is research that is more
 interactive, more concise, more declarative and more reproducible. An
-example that we will be discussing later is shown in Figure 1 which
-builds a complex visualization in a single line of code.
+example that we will be discussed shortly is presented in Figure
+:ref:`layout` which builds a complex visualization as a self-contained
+example in a single line of code.
 
 
 ..
