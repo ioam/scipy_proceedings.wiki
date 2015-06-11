@@ -162,15 +162,17 @@ interoperability, openness and standardisation.
    :align: center
    :figclass: w
 
-   Example of a HoloViews datastructure and its display representation
-   taken from an IPython Notebook session. The array ``data`` is a
-   400x400 numpy array corresponding to a rendering of part of the
-   Mandelbrot Set. **A.** The ``Raster`` element display the ``data``
-   overlaid by with a horizontal line corresponding to the ``HLine``
-   element. The histogram shown is a ``Histogram`` element, showing
-   the distribution of values in the array. **B.** A ``Curve`` element
-   showing the values across the middle of the ``Raster`` image as
-   indicated by the blue horizontal line. :label:`layout`
+   Example of a composite HoloViews datastructure and its display
+   representation taken from an IPython Notebook session. The array
+   ``data`` is a 400x400 numpy array corresponding to a rendering of
+   part of the Mandelbrot Set. **A.** The ``Raster`` element display
+   the ``data`` overlaid by with a horizontal line corresponding to
+   the ``HLine`` element via the ``*`` operator. The histogram shown
+   is a ``Histogram`` element, displaying the distribution of values
+   in the array. **B.** A ``Curve`` element showing the values across
+   the middle of the ``Raster`` image as indicated by the blue
+   horizontal line. The curve is concatenated to the ``Overlay`` in
+   **A** via the ``+`` operation. :label:`layout`
 
 
 

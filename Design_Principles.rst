@@ -29,8 +29,8 @@ requiring additional code. This concept is already familiar when
 interactively working with simple data types, it is worth reviewing
 what is going on.
 
-When executing anaddition at a Python prompt such as ``>>> 1 + 2.5``,
-the expression is parsed, converted into bytecode and then executed,
+When executing an addition at a Python prompt such as ``1 + 2.5``, the
+expression is parsed, converted into bytecode and then executed,
 resulting in the float value ``3.5``. This floating point value is
 immediately returned to the user in the appropriate displayable
 representation, giving the user immediate feedback. This

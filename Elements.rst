@@ -52,21 +52,20 @@ representation used: for instance, you can pass the curve with the
 improved dimension labels directly to the constructor of the
 ``Scatter`` or ``Histogram`` element and the dimension labels will be
 preserved. This type of operation merely changes the default
-representation associated with the data and nothing else.
+representation associated with the data.
 
 In our improved declarations of ``Raster`` and ``Curve``, we declare
 two type of dimension: the key dimensions (``kdims``) and the value
 dimensions (``vdims``). The key dimension correspond to the
-independent dimension that you can index or slice the element by
-whereas the value dimensions corresponds to dependent dimension. For
-instance, you can slice the Mandelbrot element to get a new ``Raster``
-element containing a portion of the original numpy array by applying
-the slice ranges ``[100:200, 0:100]``. This slices the first key
-dimension (the real 'Re' axis) from index 100 to 200 and the second
-key dimension (the imaginary 'Im' axis) from index 0
-to 100. Similarly, you apply the slice ``[100:200]`` to the
-cross-section to get a new ``Curve`` containing the profile from index
-100 to 200 along the real axis.
+independent dimensions used to index or slice the element whereas the
+value dimensions corresponds to dependent dimension. For instance, you
+can slice the Mandelbrot element to get a new ``Raster`` element
+containing a portion of the original numpy array by applying the slice
+ranges ``[100:200, 0:100]``. This slices the first key dimension (the
+real 'Re' axis) from index 100 to 200 and the second key dimension
+(the imaginary 'Im' axis) from index 0 to 100. Similarly, you apply
+the slice ``[100:200]`` to the cross-section to get a new ``Curve``
+containing the profile from index 100 to 200 along the real axis.
 
 ..
   Add something about providing an extensible library of Elements as
@@ -79,7 +78,7 @@ the allowed number of key and value dimensions. Within these groups,
 you can easily cast your data between equivalent representations
 provided that the number and type of dimensions remain unchanged. You
 can then index and slice your elements along their respective key
-dimensions to get new elements containing the appropriately sliced
+dimensions to get new elements holding the appropriately sliced
 data.
 
 ..
