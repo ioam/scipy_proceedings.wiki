@@ -1,11 +1,15 @@
-This is the discussion
+This paper has demonstrated a succinct, flexible and interactive approach for data exploration, analysis and visualization.
 
 .. Points we would like Jim to mention
 
+   * One of the most important factors for reproducibility is to get the whole workflow into a notebook in a readable, succinct format.
+   * Layouts and overlays increase the density of information delivered in a single plot, which aids in analysis and understanding. This is in contrast to the default matplotlib inline approach, which wastes a lot of vertical space unless you decide to waste vertical space writing subplot code instead!
+   * Animations and interactivity are much, much easier in HoloViews than in any other package including R's shiny, IPython widgets, matplotlib widgets, spyre and MoviePy etc.
+   * Widgets are embeddable unlike IPython and matplotlib widgets (but also support live mode).
    * Notebook testing: Split between display and data tests. Made possible because data structures are content only.
    * Some mention that because we have datastructures you can pickle them.
    * Entire styles can be switched out to rerender the same data (by replacing the OptionsTree)
-   * 
+   * While HoloViews plotting is based on matplotlib
 
 .. Comment from outline
 
