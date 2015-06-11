@@ -45,12 +45,12 @@ currently supported ``NdMapping`` spaces includes:
 
 To get a real sense of how composing data and generating complex
 figures works within this framework we will explore some artificial
-data in Figure 2. Here we will simply vary the frequency and amplitude
-of a sine and cosine wave and discover how we can quickly and embed
-this data in a dimensioned space. The first thing we have to do is to
-declare the dimensions of the space we want to explore on a
-HoloMap. At this point we could pass the data directly to the
-constructor, but we will populate the space step-by-step instead,
+data in Figure :ref:`spaces`. Here we will simply vary the frequency
+and amplitude of a sine and cosine wave and discover how we can
+quickly and embed this data in a dimensioned space. The first thing we
+have to do is to declare the dimensions of the space we want to
+explore on a HoloMap. At this point we could pass the data directly to
+the constructor, but we will populate the space step-by-step instead,
 iterating over the frequencies, amplitudes and trigonometric
 functions, generating Curve Element one-by-one and setting them on the
 HoloMap. Once we have populated the space we could go ahead and
@@ -71,7 +71,7 @@ rendering.
    Example of a HoloViews Spaces object being visualized in two
    different ways. **A** A GridSpace of NdOverlays providing a
    condensed representation of the simple HoloMap of Curve Elements in
-   **B**.
+   **B**. :label:`spaces`
 
 If we decide that this isn't a very good representation of our data,
 it is trivial to rearrange the dimensions in a different way without
