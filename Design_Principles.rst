@@ -24,7 +24,7 @@ Design principles
 The design principles of HoloViews are an extension of the basic
 principles underlying all interactive interpreters, generalized to
 handle the more complex data structures commonly used in research. The
-goal is to *automatically* and *transparently* return display
+goal is to *automatically* and *transparently* return and display
 declarative data structures to the user for immediate feedback without
 requiring additional code. This concept is already familiar when
 interactively working with simple data types, it is worth reviewing
@@ -48,30 +48,31 @@ the IPython Notebook, you can give your array a more useful,
 interpretable visual representation such as an image or a curve
 according to the following principles:
 
-* It must be trivial to assign a useful and understandable default
+* It must be easy to assign a useful and understandable default
   representation to your data. The goal is to keep the initial barrier
   to productivity as low as possible.
-* Theses atomic object (elements) are simple wrapper to the data in
-  order to function as as suitable proxies to the contained
-  arrays. The information supplied must address content and not
-  display as elements are intended to hold essential information only.
+* Theses atomic objects (elements) are simple wrapper around the data
+  in order to act as as suitable proxies to the contained arrays. The
+  information supplied must address issues of *content* and not be
+  concerned with *display* issues as the elements should hold
+  essential information only.
 * As there are always a lot of aesthetic options associated with rich
-  visual representations, there needs to be a natural separation
-  between presentation and content.
-* As the atomic elements are kept simple by the principles above, they
+  visual representations, this naturally leads to a separation between
+  presentation and content.
+* As the principles above force the atomic elements to be simple, they
   must then be *compositional* in order to build complex
-  datastructures with complex representations suitable for
-  publication.
+  datastructures with complex representations typical of publication
+  figures.
 
 The outcome of these principles is a set of compositional
 datastructures that contain only the essential information
 corresponding to potentially complex, publication quality
-figures. These datastructures will then have an undestandable default
-visualization that may be customized to achieve the desired aethetics
-without storing these customizations on the objects themselves. This
-separation of content and presentation is a well established design
-principle and is analogous to the relationship between HTML content
-and CSS.
+figures. These datastructures have an understandable, default
+visualization that may then be customized to achieve the desired
+aesthetics without needing to store these customizations on the
+objects themselves. This separation of content and presentation is a
+well established design principle and is analogous to the relationship
+between HTML content and CSS.
 
 
 ..

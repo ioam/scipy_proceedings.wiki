@@ -36,8 +36,8 @@ highly flexible tree data structure: intermediate node correspond
 either to ``Layout`` nodes (``+``) or ``Overlay`` nodes (``*``) with
 element primitives at the leaf nodes. All the raw data corresponding
 to every visual element is conveniently accessible via key or
-attribute access by selecting an element leaf and inspecting the
-``.data`` attribute.
+attribute access on the tree by selecting leaf element and inspecting
+the ``.data`` attribute.
 
 As the elements of the tree may be of heterogeneous types there needs
 to be an automatic, easy and universal way to select either leaf
@@ -51,11 +51,11 @@ with a useful two-level indexing system by default.
 With the ability to overlay or concatenate any element with any other
 (with support for heterogenous collections) there is great flexibility
 to define complex relationships between elements. Whereas a single
-element primitive hold semantic information about a particular pieces
+element primitive holds semantic information about a particular piece
 of data, trees encode semantic information between elements. The
 composition of visual elements into a single visual representation
 expresses some underlying semantic value in grouping these particular
-chunks of data together. This is what container trees capture and
-therefore are able to represent the **semantic content** of a figure
-in a flexible way that preserves both the raw data and associated
-metadata.
+chunks of data together. This is what composite trees capture; they
+represent the overall *semantic content* of a figure in a
+highly-composable and flexible way that preserves both the raw data
+and associated metadata.

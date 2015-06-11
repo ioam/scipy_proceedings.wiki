@@ -97,7 +97,7 @@ Introduction
 The process of scientific investigation is both varied and
 continuously evolving. Regardless of the domain, research involves
 stretches of uncertain exploration punctuated by periods where crucial
-findings are distilled and disseminated. On one hand, there is the
+findings are distilled and disseminated. On the one hand, there is the
 exploratory phase, characterized by an ongoing research log whereas
 the latter stage is typically signified by the final, peer-reviewed
 publication.
@@ -108,7 +108,7 @@ computer. It is now common to interact with vast data sets, rapidly
 exploring different visualisations and analyses. Although the power of
 rapid prototyping is often invaluable during the exploration phase,
 the pace with which ideas may be trialled makes reproducibility more
-difficult as it crucial steps may be lost along the way.
+difficult as crucial steps may be lost along the way.
 
 As a result, there is a natural tension between the interactive mode
 of exploration where unproductive ideas are often tested and discarded
@@ -131,7 +131,7 @@ programming session originates with the earliest LISP interpreters in
 the 1960s. Since then, high-level programming languages have only
 become even more dynamic in nature. In recent years, the Python
 language has been adopted by researchers due to its concise, readable
-syntax. Python is well suited to dynamic interaction and features an
+syntax. Python is well suited to dynamic interaction and offers an
 interactive, textual interpreter.
 
 A typical interpreter such as the Python prompt is a text-only
@@ -147,14 +147,14 @@ results outside the environment of the interpreter.
 ..
    Citation for Mathematica?
 
-This kinda of disjointed approach is a reflection of history; the
-text-only environments where interactive interpreters were first
-employed appeared long before any rich graphical interfaces and GUI
+This disjointed approach is a reflection of history; the text-only
+environments, where interactive interpreters were first employed,
+appeared long before any rich graphical interfaces and GUI
 environments. To this day, text-only interpreters are standard due to
 the relative simplicity of working with text. Other approaches, such
-as the Mathematica Notebook have overcome the limitations of a
-text-only approach but have been constrained by their limited
-interoperability, openness and standardisation.
+as the Mathematica Notebook overcome some of the limitations of a
+text-only format but have remained constrained by limited
+interoperability and a lack of standardised open formats.
 
 
 .. figure:: introductory_layout_example.png
@@ -179,13 +179,16 @@ interoperability, openness and standardisation.
 Fixing the disconnect between data and representation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-While text-based interpreters failed to scale to data that could not
-be usefully represented as text, the web browser emerged as a
-ubiquitous, standard means of interactively working with rich media
-documents. Although early versions of the HTML standard only supported
-passive page viewing, the introduction of HTML5 has made it possible
-for anyone to engage with complex, dynamic documents in a
-bi-directional, interactive manner.
+While text-based interpreters have failed to overcome the inherent
+limitations of working with rich data, the web browser has emerged as
+a ubiquitous, means of interactively working with rich media
+documents. In addition to being universally available, web browsers
+have the benefit of being supported by open standards that remain
+supported almost indefinitely. Although early versions of the HTML
+standard only supported passive page viewing, the widespread adoption
+of HTML5 (and websockets) has made it possible for anyone to engage
+with complex, dynamic documents in a bi-directional, interactive
+manner.
 
 ..
    (mention websockets?)

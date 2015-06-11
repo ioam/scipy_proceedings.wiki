@@ -27,7 +27,7 @@ two-dimensional array.
    plot of our supplied *y*-values over the implicit *x*-axis.
 
 Although the names of the ``Elements`` suggest that these objects are
-about visualization, they are primarily concerned with content and not
+about visualization, they are primarily concerned with content and *not*
 display. The visually meaningful class names offer a convenient way to
 intuitively understand the dimensionality of the data in terms of an
 appropriate visual representation. For instance, in Figure
@@ -35,24 +35,24 @@ appropriate visual representation. For instance, in Figure
 contained data is in the form of a two-dimensional numpy array.
 
 The particular ``Raster`` shown in Figure :ref:`layout` **A** is
-declared as simply as possible, allowing the two dimensions to default
-to *x* along the x-axis and *y* along the y-axis. This is fine for
-describing the visual space but if you wanted to make it clear that
-the Mandelbrot is actually computed over the complex plane, you can
-associate this semantic information with the array using the
+declared in the simplest possible fashion, allowing the two dimensions
+to default to *x* along the x-axis and *y* along the y-axis. This is
+fine for describing the visual space but if you wanted to make it
+clear that the Mandelbrot is actually computed over the complex plane,
+you can associate this semantic information with the array using the
 declaration ``hv.Raster(data, kdims=['Re','Im'])``. Similarly, for the
 cross-section, we could supply ``kdims=['Re']`` and
 ``vdims=['Intensity']`` to the ``Curve`` constructor.
 
-Although our dimension labels are used to update the visual
-representation by setting the axis labels appropriately, this
-information is semantic content about the dimensionality of the
-data. This information exists regardless of the exact visual
-representation used: for instance, you can pass the curve with the
-improved dimension labels directly to the constructor of the
-``Scatter`` or ``Histogram`` element and the dimension labels will be
-preserved. This type of operation merely changes the default
-representation associated with the data.
+Although our dimension labels are used to update the visual output by
+setting the axis labels appropriately, this information is semantic
+content concerning the dimensionality of the data. This information
+exists regardless of the exact visual representation used: for
+instance, you can pass the curve with the improved dimension labels
+directly to the constructor of the ``Scatter`` or ``Histogram``
+element and the dimension labels will be preserved. This type of
+operation merely changes the default representation associated with
+the supplied data.
 
 In our improved declarations of ``Raster`` and ``Curve``, we declare
 two type of dimension: the key dimensions (``kdims``) and the value
