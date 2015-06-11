@@ -19,32 +19,15 @@
 .. class:: abstract
 
    ..
-      Original
-
-   Scientific visualization typically requires large amounts of custom
-   coding that obscures the underlying principles of the work and
-   makes it more difficult to reproduce the results.  Here we describe
-   how the new HoloViews Python package, combined with the IPython
-   Notebook, provides a rich, interactive interface for flexible and
-   nearly code-free visualization of your results while storing a full
-   record of the process for later reproduction.
-
-   HoloViews provides a set of general-purpose data structures
-   designed for interactive use that allows you to pair your data with
-   a small but crucial amount of semantic metadata that also provide
-   hints as to how you want to represent it visually. Together with a
-   system that completely separates presentation concerns, complex
-   visualizations can be built interactively in a declarative fashion.
-
-   It also provides powerful containers that allow you to organize
-   this data for analysis, embedding it whatever multidimensional
-   continuous or discrete space best characterizes it. The resulting
-   workflow allows nearly code-free exploration, analysis, and
-   visualization of your data and results, which leads directly to an
-   exportable recipe for reproducible research.
-
-   ..
       OLD ABSTRACT (full)
+
+      Scientific visualization typically requires large amounts of custom
+      coding that obscures the underlying principles of the work and makes
+      it more difficult to reproduce the results.  Here we describe how the
+      new HoloViews Python package, combined with the IPython Notebook,
+      provides a rich interface for flexible and nearly code-free
+      visualization of your results while storing a full record of the
+      process for later reproduction.
 
       Visualization is one of the most serious bottlenecks in science and
       engineering research.  Highly specialized plotting code often
@@ -81,6 +64,28 @@
       visualization of your data and results, which leads directly to an
       exportable recipe for reproducible research.  Try it!
 
+   Scientific visualization typically requires large amounts of custom
+   coding that obscures the underlying principles of the work and
+   makes it more difficult to reproduce the results.  Here we describe
+   how the new HoloViews Python package, combined with the IPython
+   Notebook, provides a rich, interactive interface for flexible and
+   nearly code-free visualization of your results while storing a full
+   record of the process for later reproduction.
+
+   HoloViews provides a set of general-purpose data structures
+   designed for interactive use that allows you to pair your data with
+   a small but crucial amount of semantic metadata that also provide
+   hints as to how you want to represent it visually. Together with a
+   system that completely separates presentation concerns, complex
+   visualizations can be built interactively in a declarative fashion.
+
+   It also provides powerful containers that allow you to organize
+   this data for analysis, embedding it whatever multidimensional
+   continuous or discrete space best characterizes it. The resulting
+   workflow allows nearly code-free exploration, analysis, and
+   visualization of your data and results, which leads directly to an
+   exportable recipe for reproducible research.
+
 
 .. class:: keywords
 
@@ -94,25 +99,23 @@ continuously evolving. Regardless of the domain, research involves
 stretches of uncertain exploration punctuated by periods where crucial
 findings are distilled and disseminated. On one hand, there is the
 exploratory phase, symbolised by an ongoing research log whereas the
-latter stage is typically signified by the completed, peer-reviewed
+latter stage is typically signified by the final, peer-reviewed
 publication.
 
-Although the core principles of any research program remain constant,
+Although the core principles of the research process are unchanging,
 the work of the investigator has been revolutionised by the modern
 computer. It is now common to interact with vast data sets, rapidly
 exploring different visualisations and analyses. Although the power of
 rapid prototyping is often invaluable during the exploration phase,
-the pace with which ideas may be trialled has made reproducibility
-more difficult as it becomes increasingly likely that crucial steps
-are lost along the way.
+the pace with which ideas may be trialled makes reproducibility more
+difficult as it crucial steps may be lost along the way.
 
 As a result, there is a natural tension between the interactive mode
-of exploration where it is desirable to test and discard
-unproductive ideas while also preserving key findings in a
-reproducible manner for later publication. In this paper, we present
-an approach which increases the level of interactivity and ability to
-rapidly prototype ideas while simultaneously increasing
-reproducibility.
+of exploration where unproductive ideas are often tested and discarded
+and the need to preserve important findings in a reproducible manner
+for publication. In this paper, we present an approach which increases
+the level of interactivity and ability to rapidly prototype ideas
+while simultaneously increasing reproducibility.
 
 ..
    As data sets grow and rapid, live, interactive exploration becomes
@@ -135,62 +138,68 @@ A typical interpreter such as the Python prompt is a text-only
 environment where commands are entered by the user then immediately
 parsed, executed and returned back to the user using a suitable
 representation.  This approach offers immediate feedback and works
-well for data that is naturally expressed in a concise textual form
-but begins to fail when the data cannot be usefully visualised as
-text. In such instances, a plotting package and a rich graphical
-display would then be used to present the results outside the
-environment of the interpreter.
+well for data that is naturally expressed in a concise textual
+form. Unfortunately, this approach begins to fail when the data cannot
+be usefully visualised as text. In such instances, a plotting package
+together with a rich graphical display would be used to present the
+results outside the environment of the interpreter.
+
+..
+   Citation for Mathematica?
 
 This kinda of disjointed approach is a reflection of history; the
 text-only environments where interactive interpreters were first
 employed appeared long before any rich graphical interfaces and GUI
 environments. To this day, text-only interpreters are standard due to
-the relative simplicity of working with text whereas richer
-environments (such as the IPython Qt console) have generally failed to
-gain traction.
+the relative simplicity of working with text. Other approaches, such
+as the Mathematica Notebook have overcome the limitations of a
+text-only approach but have been constrained by their limited
+interoperability, openness and standardisation.
 
- ..
-    NOTE: Don't want to insult IPython Qt people!
 
 Fixing the disconnect between data and representation
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-As text-based interpreters failed to scale to workflows involving data
-that could not be usefully represented as text, the web browser
-emerged as a ubiquitous and standardized means of interactively
-working with rich media documents. Although early versions of the HTML
-standard only supported passive page viewing, the introduction of
-HTML5 has made it common to engage in bi-directional interaction with
-complex, dynamic documents.
+While text-based interpreters failed to scale to data that could not
+be usefully represented as text, the web browser emerged as a
+ubiquitous, standard means of interactively working with rich media
+documents. Although early versions of the HTML standard only supported
+passive page viewing, the introduction of HTML5 has made it possible
+for anyone to engage with complex, dynamic documents in a
+bi-directional, interactive manner.
 
 ..
    (mention websockets?)
 
 
 The emergence of the web browser as a platform has been exploited by
-the scientific and Python communities with the development of tools
-such as the IPython Notebook [1]_ and SAGE MathCloud [2]_. These
-projects, offer interactive computation sessions in a notebook format
-instead of a traditional text prompt. Although similar to the
-traditional text-only interpreters, these notebooks allow embedding of
-graphics and other media while keeping a permanent record of useful
-commands in a rich interactive document mixing code and exposition.
+the Python community and the scientific community at large with the
+development of tools such as the IPython Notebook [1]_ and SAGE
+MathCloud [2]_. These projects, offer interactive computation sessions
+in a notebook format instead of a traditional text prompt. Although
+similar to the traditional text-only interpreters, these notebooks
+allow embedded graphics or other media (such as video) while
+maintaining a permanent record of useful commands in a rich document
+that supports interleaved code and exposition.
 
-Despite the greatly improved capabilities of these tools as rich
-computational environments, the spirit of the interactive interpreter
+Despite the greatly improved capabilities of these tools for
+computational interaction, the spirit of the interactive interpreter
 has not been restored: there is an ongoing disconnect between data and
 its representation. This artificial distinction is a lingering
 consequence of a text-only world and has resulted in a stark strict
 split between how we conceptualise 'simple' and 'complex' data. This
-split can be easily identified by the use of any plotting package such
-as matplotlib [3].
+split can be easily identified by the import of an external plotting
+package (such as matplotlib [3]) in order to generate a more useful
+representation of the data.
 
 Here we introduce HoloViews, a library of simple classes designed to
-reestablish the link between data with its representation. Although
+re-establish the link between data with its representation. Although
 HoloViews is not a plotting package, it is designed to offer a useful
-visual representation of your data while working in the IPython
-Notebook environment. The result is research that is more interactive,
-more concise, more declarative and more reproducible.
+datastructures with rich, customizable visual representations in the
+IPython Notebook environment. The result is research that is more
+interactive, more concise, more declarative and more reproducible. An
+example that we will be discussing later is shown in Figure 1 which
+builds a complex visualization in a single line of code.
 
 
 ..
