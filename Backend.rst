@@ -9,7 +9,7 @@ allowing the user to quickly and easily customize almost aspect of
 their plots, switch out plotting backend and render to different
 formats without changing anything about the actual data wrapper.
 
-.. figure:: simple_display_system.pdf
+.. figure:: display_system.pdf
 
 	Diagram of the HoloViews display and customization system,
 	highlighting the complete separation between the actual displayed
